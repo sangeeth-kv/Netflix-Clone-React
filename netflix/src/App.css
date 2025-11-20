@@ -1,0 +1,24 @@
+.header-banner {
+  position: relative;
+  display: flex;
+  min-height: 100vh;
+  flex-direction: column;
+  text-align: center;
+  align-items: center;
+  justify-content: center;
+  z-index: 0; /* content above background */
+}
+
+.header-banner::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: url("./assets/Images/netflix.jpg") no-repeat center;
+  background-size: cover;
+  filter: brightness(30%);
+  z-index: -1; /* behind content */
+}
+

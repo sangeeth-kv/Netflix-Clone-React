@@ -1,0 +1,88 @@
+.card-main-div {
+    border-top: 5px solid red;
+    border-top-left-radius: 100% 100px;
+    border-top-right-radius: 100% 100px;
+    background: black;
+}
+
+/* Title */
+.title {
+    margin: 60px 0 0px 170px; /* small margin */
+    color: white;
+    font-weight: 700;
+}
+.title-main-div {
+    margin-top: 1vh;
+    margin-left: 0;
+}
+
+/* Netflix Row */
+.card-contents {
+    display: flex;
+    gap: 20px;
+    overflow-x: auto;
+    padding: 0 60px; /* equal left & right spacing */
+}
+
+
+.card-contents::-webkit-scrollbar {
+    display: none; /* hide scrollbar */
+}
+
+/* Individual Poster */
+.card-image img {
+    width: 250px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 10px;
+    transition: transform 0.3s;
+}
+
+.card-image img:hover {
+    transform: scale(1.1);
+}
+
+/* Full width section */
+.outer-container {
+    width: 100%;
+    display: flex;
+    justify-content: center;   /* center inner container */
+    background: black;
+    padding: 40px 0;
+}
+
+/* The centered div */
+.centered-carousel {
+    width: 80%;                /* change to any fixed width like 70% / 900px */
+    max-width: 1100px;         /* keeps it neat */
+    overflow-x: auto;
+    overflow-y: hidden;
+    padding-bottom: 15px;
+}
+
+.centered-carousel::-webkit-scrollbar {
+    height: 6px;
+}
+
+.centered-carousel::-webkit-scrollbar-thumb {
+    background: #444;
+    border-radius: 10px;
+}
+
+.carousel-track {
+    display: flex;
+    gap: 20px;
+}
+
+/* Images in the carousel */
+.carousel-image {
+    width: 180px;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 10px;
+    transition: transform 0.3s;
+}
+
+.carousel-image:hover {
+    transform: scale(1.08);
+}

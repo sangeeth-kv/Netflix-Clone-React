@@ -1,0 +1,20 @@
+.footer-main-div{
+    display: flex;
+    justify-content: space-around;
+    border-top: 1px solid red;
+    padding: 50px;
+}
+ul li{
+    text-decoration: underline;
+    line-height: 30px;
+    color: rgb(143, 145, 146);
+}
+.footer-contents{
+    margin-left: 120px;
+     color: rgb(143, 145, 146);
+    background-color:black ;
+    padding-bottom: 40px;
+}
+a{
+    color: rgb(68, 68, 208);
+}

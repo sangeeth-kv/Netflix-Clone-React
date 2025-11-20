@@ -1,0 +1,28 @@
+.main-div{
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 20px;
+    margin-right: 80px;
+    flex-wrap: wrap-reverse;
+    padding-right: 10px;
+}
+.selector{
+    background-color: black;
+    color: white;
+    height: 31px;
+    width: 130px;
+    padding: 1px;
+    border: 1px solid white;
+    align-items: center;
+    border-radius: 5px;
+}
+.signin-btn{
+    height: 31px;
+    width: 70px;
+    background-color: rgb(200, 16, 16);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-weight: 700;
+}
